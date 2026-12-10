@@ -1,0 +1,60 @@
+<odoo>
+    <record id="mrp_bom_form_structure" model="ir.ui.view">
+        <field name="name">mrp.bom.form.structure</field>
+        <field name="model">mrp.bom</field>
+        <field name="inherit_id" ref="mrp.mrp_bom_form_view" />
+        <field name="arch" type="xml">
+            <xpath expr="//sheet/notebook" position="before">
+                <div
+                    class="alert alert-danger"
+                    role="alert"
+                    invisible="not structure_warning"
+                >
+                    <field name="structure_warning" />
+                </div>
+            </xpath>
+            <xpath expr="//field[@name='type']" position="after">
+                <field name="use_structure" invisible="type != 'normal'" />
+                <field
+                    name="structure_product_id"
+                    invisible="type != 'normal'"
+                    required="use_structure and type == 'normal'"
+                    options="{'no_create': True}"
+                />
+            </xpath>
+            <xpath expr="//field[@name='bom_line_ids']/list" position="attributes">
+                <attribute
+                    name="decoration-danger"
+                    add="(parent.use_structure and product_id and not structure_id)"
+                    separator=" or "
+                />
+            </xpath>
+            <xpath
+                expr="//field[@name='bom_line_ids']/list/field[@name='product_id']"
+                position="after"
+            >
+                <field
+                    name="structure_id"
+                    column_invisible="not parent.use_structure"
+                    domain="[('product_ids', 'in', [parent.structure_product_id])] if parent.structure_product_id else [('id', '=', False)]"
+                    options="{'no_create': True}"
+                />
+            </xpath>
+        </field>
+    </record>
+    <record id="mrp_bom_search_structure" model="ir.ui.view">
+        <field name="name">mrp.bom.search.structure</field>
+        <field name="model">mrp.bom</field>
+        <field name="inherit_id" ref="mrp.view_mrp_bom_filter" />
+        <field name="arch" type="xml">
+            <xpath expr="//filter[@name='normal']" position="before">
+                <filter
+                    name="incomplete_structure"
+                    string="Incomplete Structure"
+                    domain="[('use_structure', '=', True), ('bom_line_ids', 'any', [('structure_id', '=', False)])]"
+                />
+                <separator />
+            </xpath>
+        </field>
+    </record>
+</odoo>

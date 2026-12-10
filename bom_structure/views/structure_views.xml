@@ -1,0 +1,87 @@
+<odoo>
+    <record id="structure_product_list" model="ir.ui.view">
+        <field name="name">mrp.structure.product.list</field>
+        <field name="model">mrp.structure.product</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name" />
+                <field name="element_ids" widget="many2many_tags" />
+                <field name="active" optional="hide" />
+            </list>
+        </field>
+    </record>
+    <record id="structure_product_form" model="ir.ui.view">
+        <field name="name">mrp.structure.product.form</field>
+        <field name="model">mrp.structure.product</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="name" />
+                        <field name="active" />
+                    </group>
+                    <field name="element_ids">
+                        <list>
+                            <field name="name" />
+                        </list>
+                    </field>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="action_structure_product" model="ir.actions.act_window">
+        <field name="name">Product Groups</field>
+        <field name="res_model">mrp.structure.product</field>
+    </record>
+    <record id="structure_element_list" model="ir.ui.view">
+        <field name="name">mrp.structure.element.list</field>
+        <field name="model">mrp.structure.element</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name" />
+                <field name="product_ids" widget="many2many_tags" />
+                <field name="active" optional="hide" />
+            </list>
+        </field>
+    </record>
+    <record id="structure_element_form" model="ir.ui.view">
+        <field name="name">mrp.structure.element.form</field>
+        <field name="model">mrp.structure.element</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="name" />
+                        <field name="active" />
+                    </group>
+                    <field name="product_ids">
+                        <list>
+                            <field name="name" />
+                        </list>
+                    </field>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="action_structure_element" model="ir.actions.act_window">
+        <field name="name">Structure Elements</field>
+        <field name="res_model">mrp.structure.element</field>
+    </record>
+    <menuitem
+        id="menu_bom_structure"
+        name="BoM Structure"
+        parent="mrp.menu_mrp_configuration"
+        sequence="80"
+    />
+    <menuitem
+        id="menu_structure_product"
+        parent="menu_bom_structure"
+        action="action_structure_product"
+    />
+    <menuitem
+        id="menu_structure_element"
+        parent="menu_bom_structure"
+        action="action_structure_element"
+        sequence="20"
+    />
+</odoo>

@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_structure_product_user,structure.product.user,model_mrp_structure_product,mrp.group_mrp_user,1,0,0,0
+access_structure_product_manager,structure.product.manager,model_mrp_structure_product,mrp.group_mrp_manager,1,1,1,1
+access_structure_element_user,structure.element.user,model_mrp_structure_element,mrp.group_mrp_user,1,0,0,0
+access_structure_element_manager,structure.element.manager,model_mrp_structure_element,mrp.group_mrp_manager,1,1,1,1

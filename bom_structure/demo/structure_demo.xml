@@ -1,0 +1,31 @@
+<odoo noupdate="1">
+    <record id="element_metal" model="mrp.structure.element">
+        <field name="name">Metal Parts</field>
+    </record>
+    <record id="element_plastic" model="mrp.structure.element">
+        <field name="name">Plastic Parts</field>
+    </record>
+    <record id="element_upholstery" model="mrp.structure.element">
+        <field name="name">Upholstery</field>
+    </record>
+    <record id="element_supplies" model="mrp.structure.element">
+        <field name="name">Consumables</field>
+    </record>
+    <record id="element_wood" model="mrp.structure.element">
+        <field name="name">Wooden Parts</field>
+    </record>
+    <record id="group_chair" model="mrp.structure.product">
+        <field name="name">Office Chair</field>
+        <field
+            name="element_ids"
+            eval="[Command.set([ref('element_metal'), ref('element_plastic'), ref('element_upholstery'), ref('element_supplies')])]"
+        />
+    </record>
+    <record id="group_desk" model="mrp.structure.product">
+        <field name="name">Writing Desk</field>
+        <field
+            name="element_ids"
+            eval="[Command.set([ref('element_metal'), ref('element_wood'), ref('element_supplies')])]"
+        />
+    </record>
+</odoo>
