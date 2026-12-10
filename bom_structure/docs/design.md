@@ -15,11 +15,3 @@ To add a third level, introduce a self-referential `parent_id` on elements, an i
 `parent_path` and `_parent_store = True`. Existing elements become roots and retain
 their IDs. Reject cycles and extend both the selection domain and the membership
 constraint to accept descendants.
-
-## Concurrent catalog edits
-
-If one transaction assigns an element to a BoM line while another removes that element
-from the same group, both membership checks can pass before either transaction commits.
-The line can then reference an element outside its group. Strict enforcement requires a
-database-level integrity guarantee for the group-element pair or coordinated writes to a
-shared record.
