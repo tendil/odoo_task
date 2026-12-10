@@ -1,0 +1,180 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* bom_structure
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 12:46+0000\n"
+"PO-Revision-Date: 2026-12-10 12:46+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: bom_structure
+#. odoo-python
+#: code:addons/bom_structure/models/mrp_production.py:0
+msgid "%(bom)s has %(count)s component lines without a structure."
+msgstr ""
+"У специфікації %(bom)s є рядки компонентів без структури. Кількість - "
+"%(count)s."
+
+#. module: bom_structure
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_structure_element__active
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_structure_product__active
+msgid "Active"
+msgstr "Активний"
+
+#. module: bom_structure
+#: model:ir.model,name:bom_structure.model_mrp_bom
+msgid "Bill of Material"
+msgstr "Специфікація"
+
+#. module: bom_structure
+#: model:ir.model,name:bom_structure.model_mrp_bom_line
+msgid "Bill of Material Line"
+msgstr "Рядок специфікації"
+
+#. module: bom_structure
+#: model:ir.ui.menu,name:bom_structure.menu_bom_structure
+msgid "BoM Structure"
+msgstr "Структура BOM"
+
+#. module: bom_structure
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_structure_element__create_uid
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_structure_product__create_uid
+msgid "Created by"
+msgstr "Створив"
+
+#. module: bom_structure
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_structure_element__create_date
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_structure_product__create_date
+msgid "Created on"
+msgstr "Створено"
+
+#. module: bom_structure
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_bom__display_name
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_bom_line__display_name
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_production__display_name
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_structure_element__display_name
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_structure_product__display_name
+msgid "Display Name"
+msgstr "Назва для відображення"
+
+#. module: bom_structure
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_bom__id
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_bom_line__id
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_production__id
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_structure_element__id
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_structure_product__id
+msgid "ID"
+msgstr "ID"
+
+#. module: bom_structure
+#: model_terms:ir.ui.view,arch_db:bom_structure.mrp_bom_search_structure
+msgid "Incomplete Structure"
+msgstr "Неповна структура"
+
+#. module: bom_structure
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_structure_element__write_uid
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_structure_product__write_uid
+msgid "Last Updated by"
+msgstr "Востаннє оновив"
+
+#. module: bom_structure
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_structure_element__write_date
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_structure_product__write_date
+msgid "Last Updated on"
+msgstr "Останнє оновлення"
+
+#. module: bom_structure
+#. odoo-python
+#: code:addons/bom_structure/models/mrp_bom.py:0
+msgid "Line %(number)s: component %(component)s has no structure."
+msgstr ""
+"Рядок № %(number)s, компонент %(component)s не містить значення в колонці "
+"'Структура'."
+
+#. module: bom_structure
+#: model:ir.model,name:bom_structure.model_mrp_production
+msgid "Manufacturing Order"
+msgstr "Замовлення на виробництво"
+
+#. module: bom_structure
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_structure_element__name
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_structure_product__name
+msgid "Name"
+msgstr "Назва"
+
+#. module: bom_structure
+#: model:ir.model,name:bom_structure.model_mrp_structure_product
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_bom__structure_product_id
+msgid "Product Group"
+msgstr "Належність до продукту"
+
+#. module: bom_structure
+#: model:ir.actions.act_window,name:bom_structure.action_structure_product
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_structure_element__product_ids
+#: model:ir.ui.menu,name:bom_structure.menu_structure_product
+msgid "Product Groups"
+msgstr "Належність до продукту"
+
+#. module: bom_structure
+#. odoo-python
+#: code:addons/bom_structure/models/mrp_bom.py:0
+msgid "Select a product group for a structured manufacturing BoM."
+msgstr ""
+"Для виробничої специфікації з увімкненою структурою виберіть належність до "
+"продукту."
+
+#. module: bom_structure
+#. odoo-python
+#: code:addons/bom_structure/models/mrp_bom.py:0
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_bom__use_structure
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_bom_line__structure_id
+msgid "Structure"
+msgstr "Структура"
+
+#. module: bom_structure
+#: model:ir.model,name:bom_structure.model_mrp_structure_element
+msgid "Structure Element"
+msgstr "Елемент структури"
+
+#. module: bom_structure
+#: model:ir.actions.act_window,name:bom_structure.action_structure_element
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_structure_product__element_ids
+#: model:ir.ui.menu,name:bom_structure.menu_structure_element
+msgid "Structure Elements"
+msgstr "Елементи структури"
+
+#. module: bom_structure
+#: model:ir.model.fields,field_description:bom_structure.field_mrp_bom__structure_warning
+msgid "Structure Warning"
+msgstr "Попередження щодо структури"
+
+#. module: bom_structure
+#. odoo-python
+#: code:addons/bom_structure/models/mrp_bom_line.py:0
+msgid "The structure element must belong to the BoM's product group."
+msgstr "Елемент структури має належати до групи, вибраної у специфікації."
+
+#. module: bom_structure
+#. odoo-python
+#: code:addons/bom_structure/models/structure.py:0
+msgid "This value is used in bills of materials. Archive it instead."
+msgstr ""
+"Значення використовується в специфікаціях. Видалення неможливе, використайте"
+" архівування."
+
+#. module: bom_structure
+#. odoo-python
+#: code:addons/bom_structure/models/mrp_bom.py:0
+msgid ""
+"Values in the Structure column were cleared. Click Discard to restore them."
+msgstr ""
+"Значення в колонці «Структура» очищено. Щоб повернути їх, натисніть "
+"'Відкинути'."

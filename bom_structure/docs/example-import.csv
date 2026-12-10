@@ -1,0 +1,3 @@
+id,product_tmpl_id,product_qty,structure_product_id,bom_line_ids/id,bom_line_ids/product_id,bom_line_ids/product_qty,bom_line_ids/structure_id
+demo_chair_bom,Training Chair,1,Office Chair,demo_chair_line_frame,Training Frame,1,Metal Parts
+,,,,demo_chair_line_bolt,Training Bolt,4,Consumables
